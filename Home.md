@@ -5,33 +5,7 @@ The UIAPPicker is simple way to show custom UIPicker in selected view without us
 
 ### [[Installation]]
 
-
-### Usage
-#### Picker initialization 
-```objective-c
-@property (strong, nonatomic) UIAPPicker *apPicker;
-
-- (UIAPPicker *)apPicker
-{
-    if (!_apPicker) {
-        _apPicker = [UIAPPicker pickerForView:self.view delegate:self];
-    }
-    return _apPicker;
-}
-```
-
-#### Show Picker
-```objective-c
-[self.apPicker show:@[@"Moscow", @"New York",  @"Paris", @"Berlin", @"Ankara"] withSelectedRow:0];
-```
-
-#### UIAPPickerDelegate
-```objective-c
-@protocol UIAPPickerDelegate
-- (void)pickerDidCancel:(UIAPPicker *)anPicker;
-- (void)picker:(UIAPPicker *)anPicker didSelectItem:(id)anItem;
-@end
-```
+### [[Usage]]
 
 ## License
 UIAPPicker is available under the MIT license. See the LICENSE file for more info.
