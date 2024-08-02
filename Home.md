@@ -12,6 +12,7 @@ platform :ios, '6.1'
 pod "UIAPPicker"
 ```
 
+### Usage
 #### Picker initialization 
 ```objective-c
 @property (strong, nonatomic) UIAPPicker *apPicker;
