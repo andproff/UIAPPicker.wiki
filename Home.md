@@ -7,5 +7,4 @@ The UIAPPicker is simple way to show custom UIPicker in selected view without us
 
 ### [[Usage]]
 
-## License
-UIAPPicker is available under the MIT license. See the LICENSE file for more info.
+## [[License]]
