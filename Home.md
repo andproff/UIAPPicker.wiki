@@ -3,7 +3,7 @@ UIAPPicker
 
 The UIAPPicker is simple way to show custom UIPicker in selected view without using UIActionSheet.
 
-### Installation with CocoaPods
+### Installation
 This project support installations with CocoaPods
 
 #### Podfile
